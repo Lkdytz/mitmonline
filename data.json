@@ -30,19 +30,21 @@
       "author": "Digituniq",
       "replies": [],
       "reactions": {
-        "like": 1,
+        "like": 2,
         "heart": 0,
         "laugh": 0
       },
       "reactedBy": {
         "like": [
-          1
+          1,
+          7
         ],
         "heart": [],
         "laugh": []
       },
       "likedBy": [
-        1
+        1,
+        7
       ],
       "createdAt": 1793881872392
     },
